@@ -2,7 +2,7 @@
 /* vim: set ts=2: */
 /*exported XLSX */
 /*global global, exports, module, require:false, process:false, Buffer:false, ArrayBuffer:false, DataView:false, Deno:false, Float32Array:false */
-var XLSX = {};
+XLSX = {};
 function make_xlsx_lib(XLSX){
 XLSX.version = '0.20.0';
 var current_codepage = 1200, current_ansi = 1252;

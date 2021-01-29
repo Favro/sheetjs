@@ -2,7 +2,7 @@
 /* vim: set ts=2: */
 /*exported XLSX */
 /*global process:false, Buffer:false, ArrayBuffer:false, DataView:false, Deno:false */
-var XLSX = {};
+XLSX = {};
 XLSX.version = '0.20.0';
 var current_codepage = 1200, current_ansi = 1252;
 /*:: declare var cptable:any; */
