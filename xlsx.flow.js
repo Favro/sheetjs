@@ -2,7 +2,7 @@
 /* vim: set ts=2: */
 /*exported XLSX */
 /*global global, exports, module, require:false, process:false, Buffer:false, ArrayBuffer:false */
-var XLSX = {};
+XLSX = {};
 function make_xlsx_lib(XLSX){
 XLSX.version = '0.17.5';
 var current_codepage = 1200, current_ansi = 1252;
@@ -22821,4 +22821,5 @@ else make_xlsx_lib(XLSX);
 /* NOTE: the following extra line is needed for "Lightning Locker Service" */
 if(typeof window !== 'undefined' && !window.XLSX) try { window.XLSX = XLSX; } catch(e) {}
 /*exported XLS, ODS */
-var XLS = XLSX, ODS = XLSX;
+XLS = XLSX;
+ODS = XLSX;
