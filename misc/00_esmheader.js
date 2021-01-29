@@ -2,4 +2,4 @@
 /* vim: set ts=2: */
 /*exported XLSX */
 /*global process:false, Buffer:false, ArrayBuffer:false, DataView:false, Deno:false */
-var XLSX = {};
+XLSX = {};

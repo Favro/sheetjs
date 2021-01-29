@@ -1,8 +1,8 @@
 /*! xlsx.js (C) 2013-present SheetJS -- http://sheetjs.com */
 /* vim: set ts=2: */
 /*exported XLSX */
-/*global global, exports, module, require:false, process:false, Buffer:false, ArrayBuffer:false, DataView:false, Deno:false, Set:false, Float32Array:false */
-var XLSX = {};
+/*global global, exports, module, require:false, process:false, Buffer:false, ArrayBuffer:false, DataView:false, Deno:false, Float32Array:false */
+XLSX = {};
 function make_xlsx_lib(XLSX){
 XLSX.version = '0.20.3';
 var current_codepage = 1200, current_ansi = 1252;
