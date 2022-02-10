@@ -46,7 +46,7 @@
 		"acorn": "7.4.1",
 		"alex": "^9.1.0",
 		"blanket": "~1.2.3",
-		"commander": "~2.17.1",
+		"commander": "^2.20.3",
 		"dtslint": "^0.1.2",
 		"eslint": "7.23.0",
 		"eslint-plugin-html": "^6.1.2",
